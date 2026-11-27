@@ -1,4 +1,4 @@
-# Hi there, I'm Kongcchi 👋
+# Hi there, I'm Kongcchiㅡ
 
 > 🌾 From feed to table — safeguarding quality with data
 
@@ -39,11 +39,11 @@
 
 ## 🎸 Off the Clock
 
-- 🎸 Fan life (otaku mode on)
+- 🎸 Otaku
 - 🏀 Weekend basketball
 
 ---
 
-📫 Contact: sbryant24@naver.com
+📫 Contact: 
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kongcchi&show_icons=true&theme=default&hide_border=true)
